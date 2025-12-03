@@ -1,0 +1,26 @@
+:root{
+    --couleur-de-fond: #FEFAE0;
+    --couleur-primaire: #283618;
+    --couleur-secondaire: #BC6C25;
+}
+
+body{
+    background-color: var(--couleur-de-fond, #FEFAE0);
+    font-family: "Inter", sans-serif;
+}
+
+header{
+    background-color: var(--couleur-primaire, #283618);
+    height: 55px;
+}
+
+.titre{
+    display: grid;
+    grid-template-rows: 3fr 2fr 1fr;
+}
+
+.titre h1{
+    color: white;
+    font-weight: bold;
+    grid-row: 2 / 3;
+}
